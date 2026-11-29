@@ -1,0 +1,59 @@
+# ==========================================
+# Generated Datasets & Simulation Outputs
+# ==========================================
+# Ignore large generated datasets in data/, but keep .gitkeep and the ROM .coe file
+data/*
+!data/.gitkeep
+!data/lut_corrections.coe
+
+# ==========================================
+# Vivado & XSim Build Artifacts
+# ==========================================
+# Generated project directory created by vivado/build_project.tcl
+vivado/build/
+
+# Standard Vivado generated folders (safety net if opened elsewhere)
+*.runs/
+*.sim/
+*.cache/
+*.gen/
+*.srcs/
+*.ip_user_files/
+*.hw/
+.Xil/
+
+# Vivado & XSim logs, journals, and crash dumps
+vivado*.log
+vivado*.jou
+vivado*.str
+*.backup.log
+*.backup.jou
+webtalk*.log
+webtalk*.jou
+xelab.*
+xsim.*
+xvlog.*
+xvhdl.*
+
+# ==========================================
+# Python & Testing
+# ==========================================
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# OS & IDE Files
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
