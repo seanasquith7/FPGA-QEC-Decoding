@@ -23,6 +23,7 @@ python python/lut_precomputation.py
 Recreate FPGA-QEC-Decoding.xpr and the Zynq UltraScale+ Block Design
 
 ```powershell
+cd vivado/build
 vivado -mode batch -source vivado/build_project.tcl
 ```
 
@@ -43,5 +44,6 @@ vivado -mode batch -source vivado/run_sim.tcl
 Compare the Vivado RTL simulation output against ground-truth logical flips and PyMatching CPU timings (writes `data/validation_report.json`):
 
 ```bash
+cd ../..
 python pynq/validate_predictions.py
 ```

@@ -4,13 +4,13 @@
 # Ignore large generated datasets in data/, but keep .gitkeep and the ROM .coe file
 data/*
 !data/.gitkeep
-!data/lut_corrections.coe
 
 # ==========================================
 # Vivado & XSim Build Artifacts
 # ==========================================
 # Generated project directory created by vivado/build_project.tcl
-vivado/build/
+vivado/build/*
+!vivado/build/.gitkeep
 
 # Standard Vivado generated folders (safety net if opened elsewhere)
 *.runs/
