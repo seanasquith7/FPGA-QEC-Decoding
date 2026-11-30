@@ -22,9 +22,9 @@ python python/lut_precomputation.py
 
 Recreate FPGA-QEC-Decoding.xpr and the Zynq UltraScale+ Block Design
 
-```powershell
+```bash
 cd vivado/build
-vivado -mode batch -source vivado/build_project.tcl
+vivado -mode batch -source ../build_project.tcl
 ```
 
 ---
@@ -34,7 +34,7 @@ vivado -mode batch -source vivado/build_project.tcl
 Stage `data/syndromes.txt` into XSim, simulate `tb_decoder_top` across all `100,000` shots, and export `data/fpga_sim_preds.txt`:
 
 ```bash
-vivado -mode batch -source vivado/run_sim.tcl
+vivado -mode batch -source ../run_sim.tcl
 ```
 
 ---
